@@ -65,7 +65,7 @@ function readStoredSource(): string {
             <div>
               <h3>星盒工具箱</h3>
               <p>
-                v{{ latest()?.version ?? "2.8.0" }} · 通用 APK
+                v{{ latest()?.version ?? "2.8.1" }} · 通用 APK
                 @if (latest()?.size) { · {{ latest()!.size }} }
               </p>
             </div>
@@ -74,7 +74,7 @@ function readStoredSource(): string {
           <dl class="req">
             <div>
               <dt>最新版本</dt>
-              <dd>v{{ latest()?.version ?? "2.8.0" }}</dd>
+              <dd>v{{ latest()?.version ?? "2.8.1" }}</dd>
             </div>
             @if (latest()?.size) {
               <div><dt>文件大小</dt><dd>{{ latest()!.size }}</dd></div>
@@ -103,12 +103,12 @@ function readStoredSource(): string {
               <div class="pills">
                 @if (lanzouUrl()) {
                   <a class="pill cloud" [href]="lanzouUrl()" target="_blank" rel="noopener noreferrer">
-                    蓝奏云 v{{ latest()?.version ?? "2.8.0" }}
+                    蓝奏云 v{{ latest()?.version ?? "2.8.1" }}
                   </a>
                 }
                 @if (feijipanUrl()) {
                   <a class="pill cloud" [href]="feijipanUrl()" target="_blank" rel="noopener noreferrer">
-                    小飞机网盘 v{{ latest()?.version ?? "2.8.0" }}
+                    小飞机网盘 v{{ latest()?.version ?? "2.8.1" }}
                   </a>
                 }
               </div>
@@ -126,7 +126,7 @@ function readStoredSource(): string {
           }
 
           <a class="btn" [href]="downloadHref()" target="_blank" rel="noopener noreferrer">
-            下载 APK v{{ latest()?.version ?? "2.8.0" }}
+            下载 APK v{{ latest()?.version ?? "2.8.1" }}
           </a>
 
           <div class="links">
@@ -695,7 +695,7 @@ export default class DownloadComponent {
   /** GitHub 资产直链：最新版有 asset 才有 */
   githubAsset = signal<string | null>(null);
   /** 兜底地址（releases.json 读取失败时仍可下载当前版本） */
-  private readonly mainUrl = "/download/starbox-2.8.0.apk";
+  private readonly mainUrl = "/download/starbox-2.8.1.apk";
 
   /** 最新版 APK 直接地址：GitHub 资产优先，其次官网自托管 */
   protected readonly directUrl = signal<string | null>(null);
